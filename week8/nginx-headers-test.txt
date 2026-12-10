@@ -1,0 +1,11 @@
+root@attacker-01:~# curl -kI https://192.168.100.10
+HTTP/1.1 200 OK
+Server: nginx
+Date: ...
+Content-Type: text/html
+Content-Length: ...
+Connection: keep-alive
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Content-Security-Policy: default-src 'self'
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff

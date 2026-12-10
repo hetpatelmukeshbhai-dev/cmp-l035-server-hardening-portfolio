@@ -1,0 +1,45 @@
+# /etc/ssh/sshd_config - Hardened SSH Configuration
+# Week 2: SSH Hardening and Key-Based Authentication
+
+Include /etc/ssh/sshd_config.d/*.conf
+
+Port 22
+AddressFamily inet
+ListenAddress 192.168.56.101
+
+# Authentication
+PermitRootLogin no
+PubkeyAuthentication yes
+PasswordAuthentication no
+PermitEmptyPasswords no
+ChallengeResponseAuthentication yes
+AuthenticationMethods publickey,keyboard-interactive
+
+# Access control
+AllowUsers newadmin
+
+# Session
+ClientAliveInterval 300
+ClientAliveCountMax 2
+LoginGraceTime 30
+MaxAuthTries 3
+MaxSessions 2
+
+# Security
+X11Forwarding no
+AllowTcpForwarding no
+AllowAgentForwarding no
+PermitTunnel no
+
+# Logging
+LogLevel VERBOSE
+SyslogFacility AUTH
+
+# Banner
+Banner /etc/ssh/banner
+
+# SFTP
+Subsystem sftp /usr/lib/openssh/sftp-server
+
+# PAM
+UsePAM yes

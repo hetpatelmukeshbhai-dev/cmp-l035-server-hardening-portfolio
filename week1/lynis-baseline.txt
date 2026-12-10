@@ -1,0 +1,21 @@
+Lynis 3.0.7 - Security Audit (Baseline)
+Host: ops-01
+OS: Ubuntu 22.04 LTS
+Kernel: 5.15.0
+
+Hardening index : 56 [###########         ]
+Tests performed : 249
+Plugins enabled : 1
+
+Warnings (3):
+  ! Found one or more vulnerable packages. [PKGS-7392]
+  ! inetd service running with enabled services. [INSE-8006]
+  ! Permissions for directory /etc/sudoers.d are too broad. [AUTH-9252]
+
+Key findings:
+  - Telnet (port 23) active via inetd
+  - 19 running services
+  - No firewall active
+  - AppArmor enabled but 37 unconfined processes
+  - No SSH hardening applied
+  - Default password policies

@@ -1,0 +1,23 @@
+Lynis 3.0.7 - Security Audit (Before Week 6 Hardening)
+Host: ops-01
+OS: Ubuntu 22.04 LTS
+
+Hardening index : 63 [############        ]
+Tests performed : 249
+Plugins enabled : 1
+
+Warnings (1):
+  ! Found one or more vulnerable packages. [PKGS-7392]
+
+Suggestions (50):
+  - Install fail2ban [DEB-0880]
+  - Set GRUB password [BOOT-5122]
+  - Harden system services [BOOT-5264]
+  - Configure password hashing rounds [AUTH-9230]
+  - Harden SSH configuration [SSH-7408]
+  - Install file integrity tool [FINT-4350]
+  - Enable auditd [ACCT-9628]
+  - Install malware scanner [HRDN-7230]
+
+Firewall: [V] Active
+Malware scanner: [X] Not found

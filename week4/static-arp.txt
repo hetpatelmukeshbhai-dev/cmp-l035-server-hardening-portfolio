@@ -1,0 +1,7 @@
+newadmin@ops-01:~$ cat /etc/ethers
+# Static ARP entries for intnet - Week 4 ARP spoofing defence
+# attacker-01 MAC address on intnet
+192.168.100.20  08:00:27:xx:xx:xx
+
+newadmin@ops-01:~$ ip neigh show dev enp0s9
+192.168.100.20 lladdr 08:00:27:xx:xx:xx PERMANENT

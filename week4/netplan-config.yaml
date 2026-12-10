@@ -1,0 +1,14 @@
+# /etc/netplan/00-installer-config.yaml
+# Week 4: Network segmentation configuration
+
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: true
+    enp0s8:
+      addresses:
+        - 192.168.56.101/24
+    enp0s9:
+      addresses:
+        - 192.168.100.10/24
